@@ -52,3 +52,13 @@ as sensor fusion and Kalman filtering.
 
 ## Sensor Readings: 
 <img width="1920" height="1080" alt="Screenshot (453)" src="https://github.com/user-attachments/assets/efedf604-b239-4eac-9694-2dcbcd5b619e" />
+
+# Filtering: 
+Filtering is used to reduce any unwanted fluctuations in the sensor measurements.
+
+Here, I have used Moving Average Filter, which calculates the average of a particular number of sensor readings.
+Let's say the window size is 10, that means the average of latest 10 readings is calculated, which gives us
+smoother data.
+
+<img width="1920" height="1080" alt="Screenshot (454)" src="https://github.com/user-attachments/assets/d801c6b2-aa3f-46bc-a026-5fddc9e142fe" />
+
