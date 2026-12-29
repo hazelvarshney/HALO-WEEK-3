@@ -18,3 +18,32 @@ MAVLink is used for communication between an autopilot software and the ground c
 6. armed - check whether our drone is armed or not.
 7. rel_alt_m - Represents UAV's altitude relative to its home position.
 
+# IMU Fundamentals:
+An IMU stands for Inertial Measurement Unit. It measures the movement and orientation of our drone.
+
+It contains an: 
+1. Accelerometer - Measures the acceleration along the three axes.
+2. Gyroscope - Measures the angular velocity along the three axes.
+
+# I2C Communication and Sampling:
+Protocol used for communication between a microcontroller (ESP32) with an IMU sensor, such as MP6050,
+in order to retrieve accelerometer and gyroscope readings.
+
+# Sampling: 
+It is the process of reading measurements received from sensors at regular time intervals.
+The sampling rate is the number of readings taken per second. For example sampling rate of 100 means 
+100 readings taken per second.
+
+## Calibration : 
+Calibration is performed to correct errors in sensor measurements.
+
+## Sensor Noise:
+Unwanted variations that may be introduced in the sensors is known as sensor noise. We can use filtering 
+techniques to get rid of this unwanted noise.
+
+## Raw sensor estimates vs Autopilot estimates
+
+Raw sensor estimates refer to the direct measurements received from the sensors.
+Autopilot on the other hand combines measurements from multiple sensors using estimation techniques such
+as sensor fusion and Kalman filtering.
+
