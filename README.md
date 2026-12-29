@@ -18,6 +18,10 @@ MAVLink is used for communication between an autopilot software and the ground c
 6. armed - check whether our drone is armed or not.
 7. rel_alt_m - Represents UAV's altitude relative to its home position.
 
+# Autonomous Mission Scripting
+
+https://github.com/user-attachments/assets/e623d2f5-e876-4559-8189-c383fe76c7da
+
 # IMU Fundamentals:
 An IMU stands for Inertial Measurement Unit. It measures the movement and orientation of our drone.
 
