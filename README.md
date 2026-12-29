@@ -47,3 +47,8 @@ Raw sensor estimates refer to the direct measurements received from the sensors.
 Autopilot on the other hand combines measurements from multiple sensors using estimation techniques such
 as sensor fusion and Kalman filtering.
 
+# Stimulating sensor readings
+<img width="1920" height="1080" alt="Screenshot (452)" src="https://github.com/user-attachments/assets/67ffdad4-15e7-43fa-8d4e-aa92d2b5ce2e" />
+
+## Sensor Readings: 
+<img width="1920" height="1080" alt="Screenshot (453)" src="https://github.com/user-attachments/assets/efedf604-b239-4eac-9694-2dcbcd5b619e" />
